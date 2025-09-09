@@ -30,10 +30,8 @@ trainSetInputData = []
 ### output set
 outputSetData = []
 
-graphY = []
 
 for row in trainSet:
-    graphY.append(row[0])
     trainSetInputData.append(
         [float(row[0]),  ## square feet
          float(row[1]),  ## num_rooms
